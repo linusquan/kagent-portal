@@ -1,0 +1,13 @@
+node_modules
+.next
+data
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.tar.gz
+kubeconfig
+kubeconfig*
+*.kubeconfig
+*.pem
+.DS_Store
